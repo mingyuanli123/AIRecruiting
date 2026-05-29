@@ -1,0 +1,86 @@
+{
+  "candidate_search_strategy": {
+    "target_backgrounds": [
+      "Computer Science students",
+      "Software Engineering students",
+      "Information Technology students",
+      "Related technical fields"
+    ],
+    "target_companies": [
+      "Fast-moving startups",
+      "Tech incubators",
+      "Software development firms",
+      "Innovative tech companies"
+    ],
+    "keywords": [
+      "Full Stack Engineering",
+      "Software Development",
+      "Internship",
+      "APIs",
+      "Databases",
+      "Coding Fundamentals",
+      "Problem-solving",
+      "Software Projects"
+    ],
+    "seniority": "Intern level (typically BS/MS students, 0-2 years experience). This range is chosen as the role is specifically for summer interns, indicating entry-level positions suitable for students."
+  },
+  "boolean_query": {
+    "boolean_query": "(\"Computer Science\" OR \"Software Engineering\" OR \"Information Technology\" OR \"technical field\") AND (\"Fast-moving startup\" OR \"tech incubator\" OR \"software development firm\" OR \"innovative tech company\") AND (\"Full Stack Engineering\" OR \"Software Development\" OR \"Internship\" OR \"APIs\" OR \"Databases\" OR \"Coding Fundamentals\" OR \"Problem-solving\" OR \"Software Projects\") AND (Intern OR \"0-2 years experience\")"
+  },
+  "outreach_message": {
+    "outreach_message": "Hi Alex, your backend projects impressed us! At OCBridge, you can: Work directly with founders and senior operators. Join us this summer to shape the future of hiring with our AI-driven platform, Hiring Copilot. Interested in making an impact?",
+    "specific_detail": "Work directly with founders and senior operators",
+    "character_count": 243,
+    "attempts": 1
+  },
+  "candidate_summary": {
+    "name": "Alex Johnson",
+    "current_company": "Tech Innovators Inc.",
+    "key_skills": [
+      "Strong coding fundamentals",
+      "Problem-solving skills",
+      "Experience building software projects",
+      "Familiarity with APIs",
+      "Database management"
+    ],
+    "fit_reason": "Alex is a current Computer Science student with hands-on experience in backend projects, aligning well with the requirements for a Full Stack Engineering Summer Intern at a fast-moving startup.",
+    "concerns": "Limited experience in front-end technologies may require additional training."
+  },
+  "pipeline_trace": [
+    {
+      "step": 1,
+      "action": "extract_jd_signals",
+      "attempt": 1,
+      "result": "pass",
+      "note": "Extracted JD signals."
+    },
+    {
+      "step": 2,
+      "action": "generate_search_strategy",
+      "attempt": 1,
+      "result": "pass",
+      "note": "Generated sourcing strategy."
+    },
+    {
+      "step": 3,
+      "action": "generate_boolean_query",
+      "attempt": 1,
+      "result": "pass",
+      "note": "Generated Boolean search query. Boolean query passed basic syntax and bias guardrail checks."
+    },
+    {
+      "step": 4,
+      "action": "generate_outreach_message",
+      "attempt": 1,
+      "result": "pass",
+      "note": "Outreach passed self-validation."
+    },
+    {
+      "step": 5,
+      "action": "generate_candidate_summary",
+      "attempt": 1,
+      "result": "pass",
+      "note": "Generated candidate summary card."
+    }
+  ]
+}
